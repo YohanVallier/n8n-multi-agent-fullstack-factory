@@ -56,7 +56,7 @@ O que está aqui é o mapa. Implementar o fluxo em uma conta n8n real é escopo 
 ## Contato
 
 - E-mail: yohanvallier01@gmail.com
-- LinkedIn: https://www.linkedin.com/in/yohan-vallier-895a342b7
+- LinkedIn: https://www.linkedin.com/in/yohan-vallier
 - Site: https://yohanvallier.github.io/VALLIERFLUX/
 
 Licença: todos os direitos reservados (`LICENSE`).
