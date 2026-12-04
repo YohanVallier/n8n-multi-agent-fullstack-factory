@@ -3,10 +3,10 @@
 Desenho de um segundo fluxo no n8n, desta vez em volta de uma aplicação com tela, API e banco.
 
 **Status:** em desenvolvimento, como estudo.  
-**Quem faz:** Yohan Vallier, iniciante. Montei este material com o Cursor.  
+**Quem faz:** Yohan Vallier, desenvolvedor full stack iniciante (front-end e back-end). Montei este material com o Cursor.  
 **Cliente:** nenhum. Não há licenciamento e o arquivo publicado não executa.
 
-Esta exploração fica **fora do foco**. O foco atual é organizar planilha e automatizar com Python. Full stack, como serviço, não é o que eu estou oferecendo — e eu ainda não ofereço nada.
+Sou desenvolvedor full stack iniciante: estudo front-end e back-end, e este repositório é onde desenho uma aplicação com tela, API e banco. O desenho publicado não executa e não é um serviço. O foco principal do meu estudo agora continua em organizar planilha e automatizar com Python.
 
 ## O que dá para ver
 
@@ -42,7 +42,7 @@ Licença: todos os direitos reservados (`LICENSE`).
 | [DataForge](https://github.com/YohanVallier/DataForge) | Frente principal: praticar limpeza, ETL e um modelo simples |
 | [BeaconOps](https://github.com/YohanVallier/BeaconOps) | Exploração: verificar se uma API responde |
 | [Fábrica n8n de dados](https://github.com/YohanVallier/n8n-multi-agent-software-factory-data-science) | Exploração. O JSON publicado não executa |
-| [Fábrica n8n full stack](https://github.com/YohanVallier/n8n-multi-agent-fullstack-factory) | Este repositório. Fora do foco. O JSON publicado não executa |
+| [Fábrica n8n full stack](https://github.com/YohanVallier/n8n-multi-agent-fullstack-factory) | Este repositório: desenho de fluxo multiagente full stack. O JSON publicado não executa |
 | [VALLIERFLUX](https://github.com/YohanVallier/VALLIERFLUX) | Site de estudo |
 | [freelance_hunter](https://github.com/YohanVallier/freelance_hunter) | Ferramenta pessoal: guardar só o que eu declarar |
 | [linux-terminal-vim-setup](https://github.com/YohanVallier/linux-terminal-vim-setup) | Ambiente de terminal para estudar no Ubuntu |
